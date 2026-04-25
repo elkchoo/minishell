@@ -2,6 +2,12 @@
 
 # Minishell
 
+## Authors
+
+This minishell was written by me and my partner Yiyuan (https://github.com/yuann3). I wrote the code for tokenizer, lexer, parser, quote remover, heredoc, expander and executor, and implemented the builtins echo and exit. Yiyuan wrote the code for signals, hashmap, environment, expander, heredoc, and the rest of the builtins (cd, env, export, pwd, unset).
+
+This division was, of course, not absolute, but those are the main aspects we worked on.
+
 ## Description
 
 just type man bash in your shell, and enjoy
